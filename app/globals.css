@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: only light;
+}
+
+body {
+  @apply min-h-screen bg-cream-50 bg-earth-glow text-zinc-900 antialiased;
+  background-attachment: fixed;
+}
+
+a {
+  @apply transition-all duration-200;
+}
+
+*:focus-visible {
+  @apply outline-none ring-2 ring-emerald-500 ring-offset-2 ring-offset-cream-50;
+}
+
+::selection {
+  @apply bg-emerald-200 text-zinc-900;
+}
+
+.neo-card {
+  box-shadow:
+    10px 10px 24px rgba(215, 224, 211, 0.92),
+    -10px -10px 24px #ffffff;
+}
+
+.grid-dots {
+  background-image: radial-gradient(rgba(59, 95, 67, 0.22) 1.4px, transparent 1.4px);
+  background-size: 14px 14px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.prose-soft p {
+  @apply mb-4 leading-relaxed text-zinc-700;
+}
+
+.prose-soft h2 {
+  @apply mt-8 text-2xl font-bold text-zinc-900;
+}
+
+
